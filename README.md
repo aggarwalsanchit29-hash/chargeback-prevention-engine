@@ -3,7 +3,7 @@
 ## 🚀 Live Demo
 https://sanchit-risk-engine.streamlit.app/
 
-**Visa Risk Solutions · Portfolio Project**
+**Sanchit Risk Engine · Portfolio Project**
 
 Real-time chargeback risk scoring engine with an explainable ML model and Streamlit front-end.
 
